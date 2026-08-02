@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<STYLE>
+    *{
+       margin:0;
+       padding: 0;
+    box-sizing: border-box;
+    }
+    body{
+        width:100vw;
+        height:100vh;
+    }
+    header{
+       text-align: center;
+       height:15vh;
+       width:100vw;
+       padding: 0.5em;
+       background-color: grey;
+       font-size: 2rem;
+       border: 2px solid black;
+       box-shadow: 2px 4px 20px black;
+       display: flex;
+         align-items: center;
+    justify-content: center;
+    }
+    main{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+    }
+    #player div img{
+        border: 2px solid black;
+        margin:0.9em;
+         border-radius: 20px;
+       box-shadow: 2px 4px 20px black;
+    }
+    #player h1{
+        font-size: 3em;
+        margin-left:0.5em;
+        font-family: 'Courier New', Courier, monospace;
+    }
+     #computer div img{
+        border: 2px solid black;
+        margin:0.9em;
+       border-radius: 20px;
+       box-shadow: 2px 4px 20px black;
+    }
+    #computer h1{
+        font-size: 3em;
+        margin-right:0.5em;
+        font-family: 'Courier New', Courier, monospace;
+        display: inline-block; 
+    }
+    
+    #answer1,#answer{
+        border: 2px solid black;
+        margin:0.9em;
+         padding: 0;
+         align-self:flex-start ; 
+         border-radius: 20px;
+         width: 200px; 
+         height: 200px;
+         max-width:20vw;
+         max-height: 20vh; 
+    }
+      #answer1 img,#answer img{
+        padding: 0;
+        border: none;
+        border-radius: 20px;
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        opacity: 1;
+       transition: opacity 0.5s ease-in-out;
+    }
+  
+    #result{
+        align-self: center;
+        font-size: 3rem;
+        letter-spacing: 0.1em;
+        font-family: 'Courier New', Courier, monospace;
+        color: black;
+        font-weight: bold;
+    }
+</STYLE>
+<body>
+    <header>
+        <h1>ROCK PAPER SISSOR</h1>
+    </header>
+    <main>
+        <div id="player">
+            <h1>player</h1>
+            <div id="rock">
+                 <buttton id="r" onclick="play('rock')"><img src="https://tse3.mm.bing.net/th/id/OIP.4h58OOuClCTJPHT_57VcUwHaHa?pid=Api&P=0&h=180" alt="" heigth="100px" width="150px"></buttton>
+            </div>
+            <div id="paper">
+                 <buttton id="p" onclick="play('paper')"><img src="https://tse3.mm.bing.net/th/id/OIP.bgrzMDgadTRDiPuelJmZUQHaG6?pid=Api&P=0&h=180" alt="" heigth="200px" width="170px"></button>
+            </div>
+            <div id="sissor">
+                 <buttton id="s" onclick="play('sissor')"><img src="https://tse4.mm.bing.net/th/id/OIP.FBgTsXOFehZ_imMmjo97RQHaFS?pid=Api&P=0&h=180" alt="" heigth="200px" width="200px"></buttton>
+            </div>
+        </div>
+        <div id="answer1">
+             <img src="https://tse2.mm.bing.net/th/id/OIP.-VPz_oR05A2WNVGbHPfB9gHaE8?pid=Api&P=0&h=180" alt="" width="200px"  height="200px">
+             
+        </div>
+        <div id="result">
+            <h1></h1>
+        </div>
+        <div id="answer">
+              <img src="https://tse2.mm.bing.net/th/id/OIP.-VPz_oR05A2WNVGbHPfB9gHaE8?pid=Api&P=0&h=180" alt="" width="200px"  height="200px">
+        </div>
+         <div id="computer">
+            <h1>computer</h1>
+            <div id="rock1">
+                 <buttton id="r1" onclick="r1click()"><img src="https://tse3.mm.bing.net/th/id/OIP.4h58OOuClCTJPHT_57VcUwHaHa?pid=Api&P=0&h=180" alt=""  heigth="100px" width="150px"></buttton>
+            </div>
+            <div id="paper1">
+                 <buttton id="p1" onclick="p1click()"><img src="https://tse3.mm.bing.net/th/id/OIP.bgrzMDgadTRDiPuelJmZUQHaG6?pid=Api&P=0&h=180" alt="" heigth="200px" width="170px"></buttton>
+            </div>
+            <div id="sissor">
+                <buttton id="s1" onclick="s1click()"><img src="https://tse4.mm.bing.net/th/id/OIP.FBgTsXOFehZ_imMmjo97RQHaFS?pid=Api&P=0&h=180" alt="" heigth="200px" width="200px"></buttton>
+            </div>
+        </div>
+    </main>
+    <script src="practice.js"></script>
+</body>
+</html>
